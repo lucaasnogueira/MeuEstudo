@@ -1,7 +1,8 @@
 {
   "cli": { "appVersionSource": "remote" },
   "build": {
-    "interno": { "distribution": "internal", "android": { "buildType": "apk" } },
-    "producao": { "autoIncrement": true }
+    "base": { "env": { "EXPO_PUBLIC_API_URL": "https://meuestudo-six.vercel.app" } },
+    "interno": { "extends": "base", "distribution": "internal", "android": { "buildType": "apk" } },
+    "producao": { "extends": "base", "autoIncrement": true }
   }
 }
