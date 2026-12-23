@@ -1,0 +1,68 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/gerado"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/// `seq` é preenchido por gatilho a cada inclusão ou alteração e serve de cursor da sincronização.
+
+/// Uma resposta dada. Nunca é alterada.
+model Resposta {
+  id          String   @id
+  questao     String
+  materia     String
+  alternativa Int
+  certa       Boolean
+  em          DateTime
+  seq         BigInt   @default(0)
+
+  @@index([seq])
+}
+
+model Simulado {
+  id           String @id
+  dados        Json
+  atualizadoEm BigInt
+  seq          BigInt @default(0)
+
+  @@index([seq])
+}
+
+/// Treino de questão discursiva (texto, tempo e correção). Vence a alteração mais recente.
+model Discursiva {
+  id           String @id
+  dados        Json
+  atualizadoEm BigInt
+  seq          BigInt @default(0)
+
+  @@index([seq])
+}
+
+/// Linha única (id = 1).
+model Preferencia {
+  id           Int    @id @default(1)
+  dados        Json
+  atualizadoEm BigInt
+  seq          BigInt @default(0)
+}
+
+/// Questões novas e correções sobre o banco original. `dados` nulo restaura a original.
+model Questao {
+  id           String   @id
+  dados        Json?
+  atualizadaEm DateTime @updatedAt
+  seq          BigInt   @default(0)
+
+  @@index([seq])
+}
+
+model TentativaLogin {
+  id Int      @id @default(autoincrement())
+  ip String
+  em DateTime @default(now())
+
+  @@index([em])
+}

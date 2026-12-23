@@ -1,0 +1,6 @@
+{
+  "name": "@meuestudo/core", "version": "1.0.0", "private": true, "type": "module",
+  "main": "src/index.ts", "types": "src/index.ts",
+  "scripts": { "typecheck": "tsc", "test": "vitest run" },
+  "devDependencies": { "typescript": "~6.0.3", "vitest": "^4.0.0", "@types/node": "^22.0.0" }
+}

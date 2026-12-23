@@ -1,0 +1,140 @@
+@dad|SQL e bancos relacionais
+A cláusula HAVING filtra grupos formados pelo GROUP BY, enquanto a cláusula WHERE filtra linhas antes do agrupamento.||A cláusula WHERE filtra grupos formados pelo GROUP BY, enquanto a cláusula HAVING filtra linhas antes do agrupamento.||Ordem lógica: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY.
+O LEFT JOIN preserva todas as linhas da tabela à esquerda, preenchendo com NULL as colunas sem correspondência à direita.||O LEFT JOIN retorna somente as linhas com correspondência nas duas tabelas.||Só linhas correspondentes: INNER JOIN.
+A expressão coluna = NULL nunca é avaliada como verdadeira, devendo-se usar IS NULL.||A expressão coluna = NULL é avaliada como verdadeira quando a coluna está vazia.||Lógica de três valores do SQL: comparação com NULL resulta em UNKNOWN.
+A função COUNT(coluna) desconsidera valores nulos, ao contrário de COUNT(*).||A função COUNT(coluna) considera valores nulos, tal como COUNT(*).||Comportamento padrão das funções de agregação.
+A chave estrangeira garante a integridade referencial entre tabelas.||A chave estrangeira garante a unicidade das linhas da própria tabela.||A unicidade é garantida pela chave primária.
+O operador UNION elimina linhas duplicadas, ao passo que UNION ALL as mantém.||O operador UNION ALL elimina linhas duplicadas, ao passo que UNION as mantém.||Padrão SQL.
+@dad|Modelagem, transações e NoSQL
+A atomicidade garante que a transação seja executada por completo ou não produza efeito algum.||A durabilidade garante que a transação seja executada por completo ou não produza efeito algum.||ACID. Durabilidade: efeitos confirmados persistem após falhas.
+A segunda forma normal elimina dependências parciais em relação à chave primária composta.||A segunda forma normal elimina dependências transitivas entre atributos não chave.||Dependências transitivas são tratadas na terceira forma normal.
+O Neo4j é exemplo de banco de dados orientado a grafos.||O Neo4j é exemplo de banco de dados orientado a documentos.||MongoDB é o exemplo clássico de orientado a documentos.
+O teorema CAP afirma que, havendo particionamento de rede, é preciso escolher entre consistência e disponibilidade.||O teorema CAP afirma que um sistema distribuído garante sempre consistência, disponibilidade e tolerância a partições.||Brewer.
+No modelo estrela, a tabela fato armazena métricas do negócio e referencia as tabelas de dimensão.||No modelo estrela, a tabela de dimensão armazena métricas do negócio e referencia as tabelas fato.||Modelagem dimensional (Kimball).
+O Redis é exemplo de armazenamento do tipo chave-valor.||O Redis é exemplo de banco de dados relacional com esquema rígido.||NoSQL em memória.
+@dad|Python, R e versionamento
+Em Python, tuplas são imutáveis, ao passo que listas podem ser alteradas após a criação.||Em Python, listas são imutáveis, ao passo que tuplas podem ser alteradas após a criação.||Tipos de sequência nativos.
+Na biblioteca pandas, o método groupby permite agregar dados por categoria.||Na biblioteca pandas, o método dropna permite agregar dados por categoria.||dropna remove valores ausentes.
+Em R, o primeiro elemento de um vetor tem índice 1.||Em R, o primeiro elemento de um vetor tem índice 0.||Índice 0 inicial é convenção de Python e de JavaScript.
+O comando git commit registra alterações no repositório local, e o git push envia-as ao repositório remoto.||O comando git push registra alterações no repositório local, e o git commit envia-as ao repositório remoto.||Fluxo básico do Git.
+O comando git pull equivale, em linhas gerais, a um git fetch seguido de integração à ramificação atual.||O comando git fetch equivale, em linhas gerais, a um git pull seguido de publicação no repositório remoto.||fetch apenas baixa referências e objetos.
+O ggplot2 é biblioteca de visualização para R, enquanto o matplotlib é voltado a Python.||O matplotlib é biblioteca de visualização para R, enquanto o ggplot2 é voltado a JavaScript.||D3.js é exemplo de biblioteca para JavaScript.
+@dad|Análise de dados e ciência de dados
+A análise diagnóstica busca explicar por que determinado fato ocorreu.||A análise preditiva busca explicar por que determinado fato ocorreu.||Tipos: descritiva, diagnóstica, preditiva e prescritiva.
+No CRISP-DM, a fase inicial é o entendimento do negócio.||No CRISP-DM, a fase inicial é a modelagem dos dados.||Entendimento do negócio, dos dados, preparação, modelagem, avaliação e implantação.
+A normalização min-max transforma os valores para um intervalo definido, em geral de 0 a 1.||A normalização min-max transforma os valores para média 0 e desvio-padrão 1.||Média 0 e desvio 1: padronização (escore z).
+O agrupamento (clustering) é técnica não supervisionada, pois dispensa rótulos conhecidos.||O agrupamento (clustering) é técnica supervisionada, pois exige rótulos conhecidos.||K-means e DBSCAN são exemplos.
+O engenheiro de dados constrói e mantém os pipelines que disponibilizam os dados para análise.||O engenheiro de dados define, em última instância, as regras de negócio e a estratégia da organização.||Papéis em projetos de dados.
+Correlação elevada entre duas variáveis não implica, por si só, relação de causalidade.||Correlação elevada entre duas variáveis comprova, por si só, relação de causalidade.||Pode haver variável de confusão ou coincidência.
+@dad|Aprendizado de máquina
+O sobreajuste (overfitting) ocorre quando o modelo se ajusta demais ao treino e perde capacidade de generalização.||O subajuste (underfitting) ocorre quando o modelo se ajusta demais ao treino e perde capacidade de generalização.||Subajuste: modelo simples demais, com erro alto já no treino.
+A precisão é a proporção de verdadeiros positivos entre os casos previstos como positivos.||A revocação (recall) é a proporção de verdadeiros positivos entre os casos previstos como positivos.||Recall: verdadeiros positivos entre os positivos reais.
+A regressão logística é usada para classificação, estimando a probabilidade de uma classe.||A regressão logística é usada para prever valores contínuos sem limite, como preços.||Função sigmoide.
+Dados de teste não devem ser usados no treinamento, sob pena de vazamento e avaliação otimista.||Dados de teste devem ser incluídos no treinamento, para que a avaliação seja mais realista.||Data leakage.
+A validação cruzada k-fold alterna as partições usadas para treino e validação.||A validação cruzada k-fold usa sempre a mesma partição para treino e validação.||Reduz a dependência de uma única divisão.
+Em bases muito desbalanceadas, a acurácia isolada pode dar falsa impressão de bom desempenho.||Em bases muito desbalanceadas, a acurácia isolada é a métrica mais confiável de desempenho.||Preferir precisão, recall, F1 ou AUC.
+@dad|IA generativa e LLMs
+A alucinação consiste na geração de conteúdo plausível, porém falso ou sem respaldo na fonte.||A alucinação consiste na recusa do modelo em responder por falta de permissão do usuário.||Decorre do caráter probabilístico da geração.
+Na técnica few-shot, o prompt inclui exemplos da tarefa desejada.||Na técnica zero-shot, o prompt inclui vários exemplos da tarefa desejada.||Zero-shot: sem exemplos.
+A geração aumentada por recuperação (RAG) fornece ao modelo trechos de fontes externas para fundamentar a resposta.||A geração aumentada por recuperação (RAG) treina o modelo do zero a cada pergunta do usuário.||Retrieval-augmented generation.
+O aumento da temperatura tende a tornar as respostas mais variadas e menos determinísticas.||O aumento da temperatura tende a tornar as respostas mais repetitivas e determinísticas.||Parâmetro de amostragem.
+A injeção de prompt busca fazer o modelo seguir instruções maliciosas embutidas na entrada.||A injeção de prompt é técnica legítima de compressão de textos longos na entrada.||Risco de segurança em aplicações com LLM.
+Modelos de linguagem de grande escala geram texto prevendo os próximos tokens com base no contexto.||Modelos de linguagem de grande escala geram texto copiando respostas de um banco relacional de perguntas.||Arquitetura transformer.
+@dad|Política de IA da RFB (Portaria RFB 647/2026) e ética
+Pela política de IA da Receita Federal, a decisão administrativa permanece sob responsabilidade do agente público.||Pela política de IA da Receita Federal, a decisão administrativa pode ser tomada de forma autônoma pelo sistema.||Portaria RFB 647/2026: vedado o uso de IA para decisões autônomas.
+O servidor deve revisar e validar os resultados produzidos por solução de IA antes de utilizá-los.||O servidor deve adotar os resultados produzidos por solução de IA homologada, dispensada a revisão.||Portaria RFB 647/2026: supervisão humana.
+É vedado permitir que fornecedor use dados da Receita Federal para treinar modelos de terceiros.||É permitido que fornecedor contratado use dados da Receita Federal para treinar modelos de terceiros.||Portaria RFB 647/2026: salvaguardas nas contratações.
+O uso institucional de IA restringe-se a soluções desenvolvidas, contratadas ou homologadas pela Receita Federal.||O uso institucional de IA abrange qualquer ferramenta pública, a critério de cada servidor.||Portaria RFB 647/2026: ambientes sob governança institucional.
+A explicabilidade refere-se à possibilidade de compreender como o sistema chegou a determinado resultado.||A explicabilidade refere-se à velocidade com que o sistema processa determinada consulta.||Princípio de IA responsável.
+Aplicações de IA destinadas a pontuação social ou vigilância massiva são incompatíveis com a política da Receita Federal.||Aplicações de IA destinadas a pontuação social são recomendadas pela política da Receita Federal para seleção de contribuintes.||Portaria RFB 647/2026: vedação a usos incompatíveis com direitos fundamentais.
+@dad|Governança e qualidade de dados
+A completude refere-se à presença dos valores necessários, sem lacunas indevidas.||A acurácia refere-se à presença dos valores necessários, sem lacunas indevidas.||Acurácia: correspondência com a realidade.
+O data owner responde pelas decisões sobre os dados de sua área, ao passo que o data steward cuida de sua gestão cotidiana.||O data steward é o proprietário jurídico dos dados, ao passo que o data owner apenas executa cópias de segurança.||Papéis de governança (DAMA).
+No modelo federado, há diretrizes centrais e autonomia dos domínios para aplicá-las.||No modelo federado, uma única área central executa toda a gestão, sem participação dos domínios.||Execução toda central: modelo centralizado.
+A linhagem de dados registra a origem e as transformações sofridas pelo dado.||A linhagem de dados registra a senha e o perfil de acesso de cada usuário.||Apoia auditoria e análise de impacto.
+A consistência é violada quando o mesmo dado aparece com valores divergentes em sistemas distintos.||A tempestividade é violada quando o mesmo dado aparece com valores divergentes em sistemas distintos.||Tempestividade: disponibilidade no tempo adequado.
+O catálogo de dados reúne metadados que facilitam localizar e compreender os conjuntos disponíveis.||O catálogo de dados substitui o banco transacional no registro de operações do dia a dia.||Metadados: dados sobre dados.
+@dad|Big Data e computação em nuvem
+Volume, velocidade e variedade são características clássicas associadas ao Big Data.||Volume, validade jurídica e verticalização são características clássicas associadas ao Big Data.||3 Vs originais, depois ampliados com veracidade e valor.
+O data lake armazena dados em formato bruto, estruturados ou não, com esquema aplicado na leitura.||O data warehouse armazena dados em formato bruto, estruturados ou não, com esquema aplicado na leitura.||Data warehouse: esquema na escrita, dados tratados.
+No modelo SaaS, o provedor gerencia a aplicação, e o usuário a consome pronta.||No modelo IaaS, o provedor gerencia a aplicação, e o usuário a consome pronta.||IaaS entrega infraestrutura; PaaS, plataforma.
+O Apache Spark realiza processamento em memória, o que favorece tarefas iterativas.||O Hadoop MapReduce realiza processamento exclusivamente em memória, o que favorece tarefas iterativas.||MapReduce grava resultados intermediários em disco.
+O Apache Kafka é plataforma de fluxo de eventos, adequada à ingestão em tempo real.||O Apache Kafka é ferramenta de planilha eletrônica, adequada à edição manual de dados.||Arquiteturas de streaming.
+Elasticidade é a capacidade de ajustar recursos conforme a demanda.||Elasticidade é a manutenção de capacidade fixa, independentemente da demanda.||Característica essencial da nuvem (NIST).
+@dad|Segurança da informação e engenharia social
+A confidencialidade assegura que a informação seja acessível somente a quem está autorizado.||A disponibilidade assegura que a informação seja acessível somente a quem está autorizado.||Disponibilidade: acesso quando necessário.
+Na criptografia assimétrica, usam-se chaves distintas, uma pública e outra privada.||Na criptografia simétrica, usam-se chaves distintas, uma pública e outra privada.||Simétrica: mesma chave para cifrar e decifrar.
+O smishing é golpe de engenharia social aplicado por mensagens de texto.||O smishing é golpe de engenharia social aplicado por ligações de voz.||Por voz: vishing.
+O HTTPS protege os dados em trânsito, mas não garante a idoneidade do site acessado.||O HTTPS garante a idoneidade do site acessado, dispensando a conferência do endereço.||Sites de phishing também podem usar certificado válido.
+O princípio do menor privilégio recomenda conceder apenas os acessos necessários à função.||O princípio do menor privilégio recomenda conceder acesso administrativo a todos, para agilizar o trabalho.||Controle de acesso.
+A autenticação multifator combina elementos de categorias distintas, como senha e token.||A autenticação multifator consiste em exigir duas senhas diferentes do mesmo usuário.||Categorias: o que se sabe, o que se tem, o que se é.
+@ctb|Estrutura conceitual e patrimônio
+Relevância e representação fidedigna são características qualitativas fundamentais da informação contábil.||Comparabilidade e tempestividade são características qualitativas fundamentais da informação contábil.||NBC TG Estrutura Conceitual: estas últimas são de melhoria.
+Ativo é recurso econômico presente controlado pela entidade como resultado de eventos passados.||Ativo é recurso econômico futuro de propriedade jurídica da entidade, ainda que sem controle.||NBC TG Estrutura Conceitual, item 4.3.
+A entidade que reporta não é necessariamente uma entidade legal.||A entidade que reporta é necessariamente uma pessoa jurídica com registro próprio.||NBC TG Estrutura Conceitual, item 3.10.
+Quando o passivo exigível supera o ativo, configura-se passivo a descoberto.||Quando o ativo supera o passivo exigível, configura-se passivo a descoberto.||Situação líquida negativa.
+O pagamento de fornecedor em dinheiro é fato permutativo, que não altera o patrimônio líquido.||O pagamento de fornecedor em dinheiro é fato modificativo diminutivo, que reduz o patrimônio líquido.||Reduz ativo e passivo no mesmo valor.
+O recebimento de duplicata com juros é fato misto aumentativo.||O recebimento de duplicata com juros é fato permutativo.||Há troca entre ativos e reconhecimento de receita.
+@ctb|Escrituração e contas
+Contas do ativo têm natureza devedora e aumentam por débito.||Contas do ativo têm natureza credora e aumentam por crédito.||Método das partidas dobradas.
+As contas retificadoras do ativo têm saldo credor.||As contas retificadoras do ativo têm saldo devedor.||Ex.: depreciação acumulada.
+O lançamento de terceira fórmula tem mais de uma conta debitada e uma conta creditada.||O lançamento de terceira fórmula tem uma conta debitada e uma conta creditada.||1ª: 1D-1C; 2ª: 1D-vários C; 3ª: vários D-1C; 4ª: vários D-vários C.
+A igualdade de saldos no balancete de verificação não garante a ausência de erros de escrituração.||A igualdade de saldos no balancete de verificação garante a ausência de erros de escrituração.||Ex.: inversão de contas ou omissão de lançamento.
+O livro Diário é obrigatório e registra os fatos em ordem cronológica.||O livro Razão registra os fatos em ordem cronológica e dispensa a escrituração do Diário.||Código Civil, arts. 1.180 e 1.184. O Razão organiza por conta.
+O estorno, a transferência e a complementação são formas de retificação de lançamento contábil.||A rasura e a substituição da folha são formas de retificação de lançamento contábil.||ITG 2000 (R1), itens 31 a 35.
+@ctb|Provisões, passivos e ativos contingentes
+A provisão é reconhecida quando há obrigação presente, saída provável de recursos e estimativa confiável.||A provisão é reconhecida quando há obrigação possível, saída remota de recursos e estimativa incerta.||NBC TG 25, item 14.
+O passivo contingente de saída possível é divulgado em nota explicativa, sem reconhecimento no balanço.||O passivo contingente de saída possível é reconhecido no balanço, sem necessidade de nota explicativa.||NBC TG 25, itens 27 e 28.
+Quando a possibilidade de saída de recursos é remota, dispensa-se a divulgação do passivo contingente.||Quando a possibilidade de saída de recursos é remota, reconhece-se provisão pelo valor máximo.||NBC TG 25, item 28.
+O ativo contingente não é reconhecido, mas é divulgado quando for provável a entrada de benefícios econômicos.||O ativo contingente é reconhecido no balanço quando for provável a entrada de benefícios econômicos.||NBC TG 25, itens 31 e 34.
+Não se reconhece provisão para perdas operacionais futuras.||Deve-se reconhecer provisão para perdas operacionais futuras.||NBC TG 25, item 63.
+A provisão deve ser revertida quando não for mais provável a saída de recursos para liquidar a obrigação.||A provisão deve ser mantida até o encerramento da entidade, ainda que a saída de recursos deixe de ser provável.||NBC TG 25, item 59.
+@ctb|Imobilizado, intangível e estoques
+O terreno, em regra, não sofre depreciação, por ter vida útil ilimitada.||O terreno sofre depreciação pela mesma taxa do edifício nele construído.||NBC TG 27, item 58.
+O custo do imobilizado inclui os gastos diretamente atribuíveis para colocá-lo em condição de uso.||O custo do imobilizado inclui os gastos com treinamento de pessoal e propaganda do novo produto.||NBC TG 27, itens 16 e 19.
+O intangível com vida útil indefinida não é amortizado, mas é submetido a teste de recuperabilidade.||O intangível com vida útil indefinida é amortizado em dez anos e dispensa teste de recuperabilidade.||NBC TG 04, itens 107 e 108.
+Os gastos com pesquisa são reconhecidos como despesa quando incorridos.||Os gastos com pesquisa são reconhecidos como ativo intangível quando incorridos.||NBC TG 04, item 54. A capitalização é possível só na fase de desenvolvimento.
+Os estoques são mensurados pelo valor de custo ou pelo valor realizável líquido, dos dois o menor.||Os estoques são mensurados pelo valor de custo ou pelo valor realizável líquido, dos dois o maior.||NBC TG 16, item 9.
+Os tributos recuperáveis não integram o custo de aquisição dos estoques.||Os tributos recuperáveis integram o custo de aquisição dos estoques.||NBC TG 16, item 11.
+@ctb|Patrimônio líquido e destinação do resultado
+O ágio na emissão de ações é registrado como reserva de capital.||O ágio na emissão de ações é registrado como receita do exercício.||Lei 6.404/1976, art. 182, §1º, 'a'.
+As ações em tesouraria são apresentadas como dedução do patrimônio líquido.||As ações em tesouraria são apresentadas como investimento no ativo não circulante.||Lei 6.404/1976, art. 182, §5º.
+A reserva legal é constituída com 5% do lucro líquido do exercício, até o limite de 20% do capital social.||A reserva legal é constituída com 20% do lucro líquido do exercício, até o limite de 5% do capital social.||Lei 6.404/1976, art. 193.
+O dividendo adicional ao mínimo obrigatório, proposto e ainda não aprovado, permanece no patrimônio líquido.||O dividendo adicional ao mínimo obrigatório, proposto e ainda não aprovado, é reconhecido como passivo.||ICPC 08 (R1).
+A reserva de lucros a realizar evita a distribuição de lucros ainda não realizados financeiramente.||A reserva de lucros a realizar destina-se a registrar o ágio na emissão de ações.||Lei 6.404/1976, art. 197.
+O prejuízo do exercício é absorvido pelos lucros acumulados, pelas reservas de lucros e pela reserva legal, nessa ordem.||O prejuízo do exercício é absorvido primeiro pela reserva legal e somente depois pelos lucros acumulados.||Lei 6.404/1976, art. 189, parágrafo único.
+@ctb|Demonstrações contábeis
+A DFC classifica os fluxos em atividades operacionais, de investimento e de financiamento.||A DFC classifica os fluxos em atividades ordinárias, extraordinárias e patrimoniais.||NBC TG 03.
+Pelo método indireto, a depreciação é somada ao lucro líquido na apuração do fluxo operacional.||Pelo método indireto, a depreciação é subtraída do lucro líquido na apuração do fluxo operacional.||Despesa que não consome caixa.
+A demonstração do resultado abrangente parte do resultado do período e acrescenta outros resultados abrangentes.||A demonstração do resultado abrangente parte do patrimônio líquido inicial e acrescenta as entradas de caixa.||NBC TG 26.
+A aquisição de imobilizado à vista é classificada como fluxo de investimento.||A aquisição de imobilizado à vista é classificada como fluxo de financiamento.||NBC TG 03, item 16.
+Direitos realizáveis após o término do exercício seguinte classificam-se no ativo realizável a longo prazo.||Direitos realizáveis após o término do exercício seguinte classificam-se no ativo circulante.||Lei 6.404/1976, art. 179.
+A DVA evidencia a riqueza gerada pela entidade e sua distribuição.||A DMPL evidencia a riqueza gerada pela entidade e sua distribuição entre empregados e governo.||NBC TG 09.
+@ctb|Receitas, despesas antecipadas e operações financeiras
+O seguro pago antecipadamente é ativo, apropriado ao resultado conforme a vigência da apólice.||O seguro pago antecipadamente é despesa integral do mês do pagamento, qualquer que seja a vigência.||Regime de competência.
+O valor recebido antecipadamente de cliente é passivo até a entrega do bem ou serviço.||O valor recebido antecipadamente de cliente é receita na data do recebimento.||NBC TG 47: passivo de contrato.
+Os encargos financeiros a transcorrer são conta retificadora do passivo.||Os encargos financeiros a transcorrer são conta de resultado do mês da contratação.||Apropriação conforme a competência.
+No desconto de duplicatas, a empresa que mantém o risco de crédito apresenta a obrigação no passivo.||No desconto de duplicatas, a empresa que mantém o risco de crédito baixa definitivamente o direito do ativo.||NBC TG 48: não há desreconhecimento quando os riscos são retidos.
+O INSS descontado do empregado é obrigação da empresa a recolher, e não despesa adicional dela.||O INSS descontado do empregado é despesa adicional da empresa, somada ao salário bruto.||A contribuição patronal, sim, é despesa da empresa.
+O ajuste a valor presente das contas a receber de longo prazo gera receita financeira ao longo do tempo.||O ajuste a valor presente das contas a receber de longo prazo gera despesa administrativa na data da venda.||NBC TG 12; Lei 6.404/1976, art. 183, VIII.
+@rlm|Lógica proposicional
+A negação de 'todo auditor é contador' é 'existe auditor que não é contador'.||A negação de 'todo auditor é contador' é 'nenhum auditor é contador'.||Negação do quantificador universal.
+A condicional 'se P, então Q' equivale a 'se não Q, então não P'.||A condicional 'se P, então Q' equivale a 'se não P, então não Q'.||Contrapositiva.
+A condicional 'se P, então Q' equivale a 'não P ou Q'.||A condicional 'se P, então Q' equivale a 'P e não Q'.||'P e não Q' é a negação da condicional.
+A negação de 'P e Q' é 'não P ou não Q'.||A negação de 'P e Q' é 'não P e não Q'.||Lei de De Morgan.
+A condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso.||A condicional só é falsa quando o antecedente e o consequente são falsos.||Tabela-verdade da condicional.
+A bicondicional é verdadeira quando as duas proposições têm o mesmo valor lógico.||A bicondicional é verdadeira quando as duas proposições têm valores lógicos opostos.||Valores opostos: disjunção exclusiva.
+@rlm|Estatística descritiva e inferência
+A mediana é menos sensível a valores extremos do que a média.||A média é menos sensível a valores extremos do que a mediana.||Medidas de tendência central.
+Somar uma constante a todos os dados não altera a variância.||Somar uma constante a todos os dados aumenta a variância na mesma quantidade.||A variância é invariante à translação.
+O erro tipo I consiste em rejeitar a hipótese nula verdadeira.||O erro tipo I consiste em não rejeitar a hipótese nula falsa.||Não rejeitar hipótese nula falsa: erro tipo II.
+O poder do teste é a probabilidade de rejeitar a hipótese nula quando ela é falsa.||O poder do teste é a probabilidade de rejeitar a hipótese nula quando ela é verdadeira.||Poder = 1 − β.
+Mantido o nível de confiança, aumentar o tamanho da amostra reduz a amplitude do intervalo para a média.||Mantido o tamanho da amostra, aumentar o nível de confiança reduz a amplitude do intervalo para a média.||Amplitude proporcional a z·σ/√n.
+Rejeita-se a hipótese nula quando o valor-p é menor que o nível de significância.||Rejeita-se a hipótese nula quando o valor-p é maior que o nível de significância.||Regra de decisão.
+@rlm|Probabilidade e correlação
+Se dois eventos são independentes, a probabilidade da interseção é o produto das probabilidades.||Se dois eventos são independentes, a probabilidade da interseção é a soma das probabilidades.||P(A∩B)=P(A)·P(B).
+Eventos mutuamente exclusivos com probabilidades positivas não são independentes.||Eventos mutuamente exclusivos com probabilidades positivas são sempre independentes.||P(A∩B)=0 ≠ P(A)·P(B).
+O coeficiente de correlação linear varia de −1 a 1.||O coeficiente de correlação linear varia de 0 a 100.||Pearson.
+Na distribuição de Poisson, a média é igual à variância.||Na distribuição de Poisson, a média é igual ao desvio-padrão elevado ao cubo.||Parâmetro λ.
+Na distribuição normal, média, mediana e moda coincidem.||Na distribuição normal, a média é sempre maior que a mediana.||Simetria.
+Na regressão linear simples, o coeficiente de determinação é o quadrado da correlação linear.||Na regressão linear simples, o coeficiente de determinação é a raiz cúbica da correlação linear.||R² = r².

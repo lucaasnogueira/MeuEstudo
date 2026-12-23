@@ -1,0 +1,48 @@
+adj|The agency published a **comprehensive** report on tax compliance.|thorough
+adj|Importers must keep **accurate** records of every shipment.|precise
+adj|The new rules are **mandatory** for all large companies.|compulsory
+adj|The inspectors found **scarce** evidence of fraud.|limited
+adj|The committee reached a **feasible** solution within the budget.|workable
+adj|Officials gave an **ambiguous** answer about the deadline.|unclear
+adj|The audit revealed **significant** gaps in the control system.|considerable
+adj|The company offered a **misleading** description of the goods.|deceptive
+adj|Taxpayers want a **straightforward** filing process.|simple
+adj|The proposal faced **widespread** opposition in the industry.|general
+adj|The algorithm remains **vulnerable** to biased data.|exposed
+adj|Several **outdated** procedures were removed from the manual.|obsolete
+verb|The authorities plan to **curb** tax evasion.|restrain
+verb|The reform will **enhance** cooperation between agencies.|improve
+verb|Companies must **disclose** their foreign assets.|reveal
+verb|The court decided to **uphold** the penalty.|maintain
+verb|The new system will **replace** several older platforms.|supersede
+verb|The minister had to **postpone** the announcement.|delay
+verb|Customs officers may **seize** prohibited goods.|confiscate
+verb|The unit will **assess** the risks of each operation.|evaluate
+verb|The software can **detect** unusual transactions.|identify
+verb|The government intends to **levy** a charge on emissions.|impose
+verb|Analysts **predict** a rise in online trade.|forecast
+verb|The agreement will **foster** transparency.|encourage
+noun|The **shortage** of staff slowed the inspections.|lack
+noun|The report highlights a **drawback** of the current model.|disadvantage
+noun|Small firms complained about the **burden** of paperwork.|load
+noun|The **outcome** of the audit surprised the managers.|result
+noun|There was a sharp **increase** in customs revenue.|rise
+noun|The team identified a **flaw** in the software.|defect
+noun|The policy created an **incentive** for early payment.|stimulus
+noun|The **scope** of the investigation was broadened.|range
+noun|The two agencies signed an **agreement** on data exchange.|accord
+noun|The **aim** of the project is to simplify tax returns.|purpose
+noun|The company paid the fine without **delay**.|postponement
+noun|The new law raised **concerns** about privacy.|worries
+conn|**Although** the system is modern, errors still occur.|Even though
+conn|The data were incomplete; **therefore**, the audit was suspended.|consequently
+conn|Revenue fell; **however**, compliance improved.|nevertheless
+conn|The tool is fast; **moreover**, it is easy to use.|furthermore
+conn|The appeal was rejected **because of** the missed deadline.|owing to
+conn|Officials reviewed the case **in order to** avoid mistakes.|so as to
+conn|**Unlike** the old rules, the new ones cover digital services.|In contrast to
+conn|**As long as** the records are complete, the refund will be paid.|Provided that
+conn|**Despite** the high cost, the project was approved.|In spite of
+conn|The office will close **unless** the budget is increased.|except if
+conn|She checked the invoice **while** he inspected the goods.|as
+conn|The claim was denied; **thus**, the company appealed.|hence

@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "MeuEstudo",
+    "slug": "meuestudo",
+    "scheme": "meuestudo",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": { "bundleIdentifier": "br.com.lucasnogueira.meuestudo", "supportsTablet": true, "infoPlist": { "ITSAppUsesNonExemptEncryption": false } },
+    "android": {
+      "package": "br.com.lucasnogueira.meuestudo",
+      "adaptiveIcon": { "backgroundColor": "#d9482b", "foregroundImage": "./assets/android-icon-foreground.png", "monochromeImage": "./assets/android-icon-monochrome.png" }
+    },
+    "plugins": [
+      "expo-router", "expo-sqlite", "expo-secure-store",
+      ["expo-splash-screen", { "image": "./assets/splash-icon.png", "imageWidth": 160, "backgroundColor": "#d9482b" }]
+    ],
+    "experiments": { "typedRoutes": false }
+  }
+}

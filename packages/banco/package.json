@@ -1,0 +1,7 @@
+{
+  "name": "@meuestudo/banco", "version": "1.0.0", "private": true, "type": "module",
+  "main": "src/index.ts", "types": "src/index.ts",
+  "scripts": { "typecheck": "tsc", "test": "node --test test/banco.test.mjs", "gerar": "cd gerador && python3 build.py" },
+  "dependencies": { "@meuestudo/core": "workspace:*" },
+  "devDependencies": { "typescript": "~6.0.3" }
+}

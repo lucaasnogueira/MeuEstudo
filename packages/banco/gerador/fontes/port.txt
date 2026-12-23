@@ -1,0 +1,60 @@
+@Crase
+A autoridade referiu-se à norma publicada na semana anterior.||A autoridade referiu-se a norma publicada na semana anterior.||'Referir-se' rege a preposição 'a', que se funde ao artigo de 'a norma publicada'.
+O contribuinte compareceu à unidade indicada na intimação.||O contribuinte compareceu à uma unidade indicada na intimação.||Não há crase antes do artigo indefinido 'uma'.
+O auditor começou a analisar os documentos entregues.||O auditor começou à analisar os documentos entregues.||Não há crase antes de verbo.
+A equipe atende das 8h às 17h, sem interrupção.||A equipe atende das 8h as 17h, sem interrupção.||Locução que indica hora determinada leva acento grave: 'das 8h às 17h'.
+O processo foi encaminhado a Vossa Senhoria ontem.||O processo foi encaminhado à Vossa Senhoria ontem.||Não há crase antes de pronomes de tratamento como 'Vossa Senhoria'.
+As partes ficaram frente a frente durante a audiência.||As partes ficaram frente à frente durante a audiência.||Não há crase entre palavras repetidas.
+A decisão é semelhante àquela proferida no ano passado.||A decisão é semelhante aquela proferida no ano passado.||'Semelhante a' + 'aquela' resulta em 'àquela'.
+@Concordância verbal
+Houve muitos pedidos de restituição no último mês.||Houveram muitos pedidos de restituição no último mês.||'Haver' no sentido de existir é impessoal: singular.
+Faz dois anos que a norma entrou em vigor.||Fazem dois anos que a norma entrou em vigor.||'Fazer' indicando tempo decorrido é impessoal.
+Devem existir outros documentos no processo.||Deve existir outros documentos no processo.||'Existir' tem sujeito ('outros documentos'), e o auxiliar concorda com ele.
+Publicaram-se os editais de intimação na data prevista.||Publicou-se os editais de intimação na data prevista.||Voz passiva sintética: o verbo concorda com o sujeito 'os editais'.
+Trata-se de medidas urgentes para conter a fraude.||Tratam-se de medidas urgentes para conter a fraude.||Sujeito indeterminado com verbo transitivo indireto: singular.
+Fui eu que elaborei a minuta da portaria.||Fui eu que elaborou a minuta da portaria.||Com o relativo 'que', o verbo concorda com o antecedente: 'eu que elaborei'.
+Precisa-se de analistas com experiência em auditoria.||Precisam-se de analistas com experiência em auditoria.||Índice de indeterminação do sujeito: verbo no singular.
+@Concordância nominal
+Seguem anexas as planilhas solicitadas pela chefia.||Segue anexo as planilhas solicitadas pela chefia.||'Anexo' concorda com o substantivo, e o verbo, com o sujeito.
+É proibida a entrada de pessoas não autorizadas.||É proibido a entrada de pessoas não autorizadas.||Com artigo determinando o sujeito, o predicativo concorda: 'proibida a entrada'.
+As servidoras estavam meio cansadas após o plantão.||As servidoras estavam meias cansadas após o plantão.||'Meio' com sentido de 'um pouco' é advérbio invariável.
+Havia bastantes motivos para a revisão do lançamento.||Havia bastante motivos para a revisão do lançamento.||'Bastantes' (= muitos) concorda com 'motivos'.
+Os próprios contribuintes corrigiram as declarações.||Os próprio contribuintes corrigiram as declarações.||'Próprio' concorda com o termo a que se refere.
+Eles mesmos assinaram os termos de responsabilidade.||Eles mesmo assinaram os termos de responsabilidade.||'Mesmo' como reforço concorda com o pronome.
+@Regência
+O cargo a que o candidato aspira exige dedicação.||O cargo que o candidato aspira exige dedicação.||'Aspirar' (almejar) rege 'a'.
+Os documentos de que o fiscal necessita já foram enviados.||Os documentos que o fiscal necessita já foram enviados.||'Necessitar' rege 'de'.
+As normas a que o servidor deve obedecer constam do manual.||As normas que o servidor deve obedecer constam do manual.||'Obedecer' é transitivo indireto na norma-padrão.
+A medida implica aumento da arrecadação.||A medida implica em aumento da arrecadação.||'Implicar' (acarretar) é transitivo direto na norma-padrão tradicional.
+Prefiro o atendimento digital ao presencial.||Prefiro mais o atendimento digital do que o presencial.||'Preferir uma coisa a outra', sem 'mais' nem 'do que'.
+O relatório a cujas conclusões me refiro foi aprovado.||O relatório cujas conclusões me refiro foi aprovado.||'Referir-se a' exige a preposição antes de 'cujas'.
+Informamos ao interessado que o prazo foi prorrogado.||Informamos ao interessado de que o prazo foi prorrogado.||'Informar algo a alguém' ou 'informar alguém de algo': não se acumulam as duas construções.
+@Pontuação
+Os contribuintes que apresentaram a declaração receberão a restituição.||Os contribuintes que apresentaram a declaração, receberão a restituição.||Não se separa o sujeito do predicado por vírgula.
+O prazo, segundo a autoridade, não será prorrogado.||O prazo segundo a autoridade, não será prorrogado.||Expressão intercalada pede duas vírgulas.
+Embora o sistema estivesse lento, a equipe concluiu o trabalho.||Embora, o sistema estivesse lento a equipe concluiu o trabalho.||A vírgula separa a oração subordinada anteposta, não a conjunção.
+Manaus, capital do Amazonas, abriga importante polo industrial.||Manaus, capital do Amazonas abriga importante polo industrial.||Aposto explicativo vem entre vírgulas.
+A alfândega liberou a carga; o importador, porém, não a retirou.||A alfândega liberou a carga; o importador porém, não a retirou.||Conjunção adversativa deslocada fica entre vírgulas.
+Foram exigidos três documentos: a fatura, o romaneio e o conhecimento de carga.||Foram exigidos três documentos; a fatura o romaneio, e o conhecimento de carga.||Dois-pontos introduzem enumeração, com itens separados por vírgulas.
+@Colocação pronominal
+Não se admite recurso fora do prazo.||Não admite-se recurso fora do prazo.||Palavra negativa atrai o pronome (próclise).
+Entregar-lhe-ei o relatório amanhã.||Entregarei-lhe o relatório amanhã.||No futuro, em início de oração, usa-se mesóclise; nunca ênclise.
+Quem me informou o prazo foi o servidor do plantão.||Quem informou-me o prazo foi o servidor do plantão.||O relativo ou interrogativo 'quem' atrai próclise.
+Encaminhamos-lhe a cópia integral do processo.||Lhe encaminhamos a cópia integral do processo.||A norma-padrão não admite pronome átono no início do período.
+Quando se concluiu a auditoria, o setor foi avisado.||Quando concluiu-se a auditoria, o setor foi avisado.||Conjunção subordinativa atrai próclise.
+Os documentos já me foram devolvidos.||Os documentos já foram-me devolvidos.||O advérbio 'já' atrai próclise.
+@Emprego de tempos e modos verbais
+Se o contribuinte mantiver a escrituração, a multa será afastada.||Se o contribuinte manter a escrituração, a multa será afastada.||Futuro do subjuntivo de 'manter': 'mantiver'.
+Quando o fiscal vir o documento, entenderá a divergência.||Quando o fiscal ver o documento, entenderá a divergência.||Futuro do subjuntivo de 'ver': 'vir'.
+A chefia interveio para resolver o impasse.||A chefia interviu para resolver o impasse.||'Intervir' conjuga-se como 'vir': 'interveio'.
+Se a empresa propuser acordo, a execução será suspensa.||Se a empresa propor acordo, a execução será suspensa.||Futuro do subjuntivo de 'propor': 'propuser'.
+Se houvesse prova suficiente, o lançamento teria sido mantido.||Se haveria prova suficiente, o lançamento teria sido mantido.||A condição hipotética pede imperfeito do subjuntivo.
+É necessário que os setores ajam em conjunto.||É necessário que os setores agem em conjunto.||'É necessário que' exige subjuntivo.
+@Ortografia e acentuação
+A equipe não sabe por que o sistema parou.||A equipe não sabe porque o sistema parou.||'Por que' (= por qual motivo) em interrogativa indireta.
+O grupo discutiu acerca dos novos prazos.||O grupo discutiu a cerca dos novos prazos.||'Acerca de' (= a respeito de) escreve-se junto.
+Os órgãos têm autonomia para fixar o cronograma.||Os órgãos tem autonomia para fixar o cronograma.||'Têm' (plural) recebe acento circunflexo.
+A sessão de julgamento foi adiada por falta de quórum.||A cessão de julgamento foi adiada por falta de quórum.||'Sessão' (reunião), 'cessão' (ato de ceder), 'seção' (divisão).
+O pedido foi indeferido, mas o interessado recorreu.||O pedido foi indeferido, mais o interessado recorreu.||'Mas' exprime oposição; 'mais', quantidade.
+Não há exceção prevista para esse caso.||Não há excessão prevista para esse caso.||Grafia correta: 'exceção'.
+O servidor agiu com discrição ao tratar do sigilo.||O servidor agiu com descrição ao tratar do sigilo.||'Discrição' (reserva) difere de 'descrição' (ato de descrever).
